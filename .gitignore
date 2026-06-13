@@ -1,0 +1,22 @@
+# Data files (too large for git)
+data/*.txt
+data/*.csv
+data/*.parquet
+*.parquet
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.env
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
